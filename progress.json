@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:12:53.732Z",
+  "generated_at": "2026-12-31T21:19:15.899Z",
   "items": {
     "problem:217": {
       "kind": "problem",
@@ -39,6 +39,19 @@
       "last_pushed_at": "2026-12-31T21:12:52.609Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:881": {
+      "kind": "problem",
+      "id": "881",
+      "title": "Reshape and Transpose a Tensor",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/881",
+      "path": "problems/0881-reshape-and-transpose-a-tensor",
+      "first_solved_at": "2026-12-31T21:19:15.098Z",
+      "last_pushed_at": "2026-12-31T21:19:15.098Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
